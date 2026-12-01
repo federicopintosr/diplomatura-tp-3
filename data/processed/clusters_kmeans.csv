@@ -2036,7 +2036,7 @@ id,cluster,nombre
 1468037802,0,"Misceláneo (votos, juegos, charla suelta)"
 1468037803,19,Computadoras
 1468037870,11,Películas y TV
-1468037939,19,Computadoras
+1468037939,0,"Misceláneo (votos, juegos, charla suelta)"
 1468037805,44,Amor
 1468037952,11,Películas y TV
 1468037989,37,Aburrimiento y cansancio
@@ -5432,7 +5432,7 @@ id,cluster,nombre
 1468828297,16,Respuestas cortas
 1468828842,21,Cómo va el día
 1468829216,20,Twitter (la plataforma)
-1468829425,18,"Internet y redes (blog, Facebook)"
+1468829425,10,"Lectura, escritura y tareas"
 1468829498,23,Deporte y ejercicio
 1468829785,28,Lluvia y clima
 1468830212,25,Trabajo
@@ -8261,7 +8261,7 @@ id,cluster,nombre
 1548282139,11,Películas y TV
 1548282562,9,Agradecimientos y felicitaciones
 1548282289,13,"Lugares cotidianos (casa, compras, hospital)"
-1548282571,3,Opiniones y acuerdo
+1548282571,1,Emociones y relaciones
 1548282856,14,"Planes (hoy, mañana, esta noche)"
 1548282838,46,Despedidas
 1548282885,29,Tuitear
@@ -14886,7 +14886,7 @@ id,cluster,nombre
 1555985322,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1555985378,27,Buenas noches
 1555985399,12,"Famosos (Jon & Kate, Miley, Farrah)"
-1555985401,19,Computadoras
+1555985401,11,Películas y TV
 1555985738,42,Volver a casa
 1555985976,33,Buenos días
 1555985965,3,Opiniones y acuerdo
@@ -17761,7 +17761,7 @@ id,cluster,nombre
 1557471717,0,"Misceláneo (votos, juegos, charla suelta)"
 1557471773,0,"Misceláneo (votos, juegos, charla suelta)"
 1557475221,22,Exámenes y escuela
-1557475311,11,Películas y TV
+1557475311,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1557476820,16,Respuestas cortas
 1557478223,0,"Misceláneo (votos, juegos, charla suelta)"
 1557478283,34,Dolores
@@ -20649,7 +20649,7 @@ id,cluster,nombre
 1559972071,17,Risas
 1559972325,21,Cómo va el día
 1559972334,19,Computadoras
-1559972832,1,Emociones y relaciones
+1559972832,23,Deporte y ejercicio
 1559972786,46,Despedidas
 1559972824,0,"Misceláneo (votos, juegos, charla suelta)"
 1559972874,22,Exámenes y escuela
@@ -24776,7 +24776,7 @@ id,cluster,nombre
 1565433005,29,Tuitear
 1565433174,32,Mascotas
 1565433481,45,Fin de semana y vacaciones
-1565433673,31,Transporte
+1565433673,45,Fin de semana y vacaciones
 1565433719,14,"Planes (hoy, mañana, esta noche)"
 1565433738,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1565433674,20,Twitter (la plataforma)
@@ -27199,7 +27199,7 @@ id,cluster,nombre
 1573368873,4,Comida
 1573368955,30,"Bebidas (café, cerveza)"
 1573368950,1,Emociones y relaciones
-1573369042,32,Mascotas
+1573369042,6,"Ropa, pelo y apariencia"
 1573369106,30,"Bebidas (café, cerveza)"
 1573369170,18,"Internet y redes (blog, Facebook)"
 1573369074,16,Respuestas cortas
@@ -27950,7 +27950,7 @@ id,cluster,nombre
 1573511379,6,"Ropa, pelo y apariencia"
 1573511455,27,Buenas noches
 1573511537,12,"Famosos (Jon & Kate, Miley, Farrah)"
-1573511748,18,"Internet y redes (blog, Facebook)"
+1573511748,10,"Lectura, escritura y tareas"
 1573511581,31,Transporte
 1573511805,13,"Lugares cotidianos (casa, compras, hospital)"
 1573511802,12,"Famosos (Jon & Kate, Miley, Farrah)"
@@ -29011,7 +29011,7 @@ id,cluster,nombre
 1573700728,7,Dormir
 1573701011,25,Trabajo
 1573701062,23,Deporte y ejercicio
-1573701084,6,"Ropa, pelo y apariencia"
+1573701084,17,Risas
 1573701089,9,Agradecimientos y felicitaciones
 1573701282,23,Deporte y ejercicio
 1573701323,1,Emociones y relaciones
@@ -29874,7 +29874,7 @@ id,cluster,nombre
 1573867255,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1573867486,40,Cómo se siente
 1573867831,7,Dormir
-1573867932,12,"Famosos (Jon & Kate, Miley, Farrah)"
+1573867932,6,"Ropa, pelo y apariencia"
 1573868143,3,Opiniones y acuerdo
 1573868627,10,"Lectura, escritura y tareas"
 1573868645,37,Aburrimiento y cansancio
@@ -30005,7 +30005,7 @@ id,cluster,nombre
 1573892788,2,Lugares y ciudades
 1573892961,17,Risas
 1573892912,1,Emociones y relaciones
-1573892894,13,"Lugares cotidianos (casa, compras, hospital)"
+1573892894,2,Lugares y ciudades
 1573892855,36,Salidas y viajes
 1573892975,9,Agradecimientos y felicitaciones
 1573892977,8,Mensajes y conexión online
@@ -35014,7 +35014,7 @@ id,cluster,nombre
 1676752649,19,Computadoras
 1676753215,40,Cómo se siente
 1676753926,5,"Personas por nombre (Jonas, Idol, Carradine)"
-1676754098,31,Transporte
+1676754098,36,Salidas y viajes
 1676754186,2,Lugares y ciudades
 1676754599,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1676755190,16,Respuestas cortas
@@ -36061,7 +36061,7 @@ id,cluster,nombre
 1676967492,7,Dormir
 1676967547,10,"Lectura, escritura y tareas"
 1676967804,41,"Eventos sociales (recitales, bodas)"
-1676969813,5,"Personas por nombre (Jonas, Idol, Carradine)"
+1676969813,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1676970041,42,Volver a casa
 1676970472,6,"Ropa, pelo y apariencia"
 1676970513,7,Dormir
@@ -42033,7 +42033,7 @@ id,cluster,nombre
 1686012831,13,"Lugares cotidianos (casa, compras, hospital)"
 1686012900,8,Mensajes y conexión online
 1686013214,3,Opiniones y acuerdo
-1686013604,2,Lugares y ciudades
+1686013604,41,"Eventos sociales (recitales, bodas)"
 1686013700,36,Salidas y viajes
 1686013933,10,"Lectura, escritura y tareas"
 1686014065,4,Comida
@@ -43567,7 +43567,7 @@ id,cluster,nombre
 1687465502,18,"Internet y redes (blog, Facebook)"
 1687465862,6,"Ropa, pelo y apariencia"
 1687466279,27,Buenas noches
-1687466304,12,"Famosos (Jon & Kate, Miley, Farrah)"
+1687466304,11,Películas y TV
 1687466360,0,"Misceláneo (votos, juegos, charla suelta)"
 1687466411,18,"Internet y redes (blog, Facebook)"
 1687466451,6,"Ropa, pelo y apariencia"
@@ -43939,7 +43939,7 @@ id,cluster,nombre
 1688069730,11,Películas y TV
 1688069893,43,"Enfermedad (resfrío, gripe porcina)"
 1688071257,48,Seguidores de Twitter
-1688072441,3,Opiniones y acuerdo
+1688072441,38,"Celulares (iPhone, BlackBerry)"
 1688073499,28,Lluvia y clima
 1688073851,37,Aburrimiento y cansancio
 1688076634,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -44714,7 +44714,7 @@ id,cluster,nombre
 1691902781,0,"Misceláneo (votos, juegos, charla suelta)"
 1691926371,29,Tuitear
 1691927294,16,Respuestas cortas
-1691928139,43,"Enfermedad (resfrío, gripe porcina)"
+1691928139,37,Aburrimiento y cansancio
 1691928322,18,"Internet y redes (blog, Facebook)"
 1691937549,44,Amor
 1691937561,8,Mensajes y conexión online
@@ -45825,7 +45825,7 @@ id,cluster,nombre
 1693533969,9,Agradecimientos y felicitaciones
 1693534180,6,"Ropa, pelo y apariencia"
 1693534225,14,"Planes (hoy, mañana, esta noche)"
-1693534401,18,"Internet y redes (blog, Facebook)"
+1693534401,0,"Misceláneo (votos, juegos, charla suelta)"
 1693534496,27,Buenas noches
 1693534694,23,Deporte y ejercicio
 1693534741,40,Cómo se siente
@@ -46148,7 +46148,7 @@ id,cluster,nombre
 1693824413,21,Cómo va el día
 1693826293,13,"Lugares cotidianos (casa, compras, hospital)"
 1693829475,7,Dormir
-1693830613,18,"Internet y redes (blog, Facebook)"
+1693830613,10,"Lectura, escritura y tareas"
 1693830798,1,Emociones y relaciones
 1693831111,10,"Lectura, escritura y tareas"
 1693831293,13,"Lugares cotidianos (casa, compras, hospital)"
@@ -48072,7 +48072,7 @@ id,cluster,nombre
 1694513182,11,Películas y TV
 1694513186,4,Comida
 1694513321,14,"Planes (hoy, mañana, esta noche)"
-1694513452,18,"Internet y redes (blog, Facebook)"
+1694513452,10,"Lectura, escritura y tareas"
 1694513681,3,Opiniones y acuerdo
 1694517658,17,Risas
 1694518688,5,"Personas por nombre (Jonas, Idol, Carradine)"
@@ -49239,7 +49239,7 @@ id,cluster,nombre
 1695001753,15,Música
 1695001989,14,"Planes (hoy, mañana, esta noche)"
 1695001906,46,Despedidas
-1695002088,3,Opiniones y acuerdo
+1695002088,24,Tristeza y empatía
 1695002167,8,Mensajes y conexión online
 1695002287,2,Lugares y ciudades
 1695002255,18,"Internet y redes (blog, Facebook)"
@@ -50604,7 +50604,7 @@ id,cluster,nombre
 1695805232,33,Buenos días
 1695805347,21,Cómo va el día
 1695805360,7,Dormir
-1695805587,12,"Famosos (Jon & Kate, Miley, Farrah)"
+1695805587,9,Agradecimientos y felicitaciones
 1695805725,0,"Misceláneo (votos, juegos, charla suelta)"
 1695805814,25,Trabajo
 1695805937,5,"Personas por nombre (Jonas, Idol, Carradine)"
@@ -53238,7 +53238,7 @@ id,cluster,nombre
 1751887107,9,Agradecimientos y felicitaciones
 1751887246,1,Emociones y relaciones
 1751887314,46,Despedidas
-1751887631,18,"Internet y redes (blog, Facebook)"
+1751887631,11,Películas y TV
 1751887625,23,Deporte y ejercicio
 1751887784,18,"Internet y redes (blog, Facebook)"
 1751887744,1,Emociones y relaciones
@@ -55492,7 +55492,7 @@ id,cluster,nombre
 1752836679,24,Tristeza y empatía
 1752836738,34,Dolores
 1752837939,21,Cómo va el día
-1752838152,8,Mensajes y conexión online
+1752838152,10,"Lectura, escritura y tareas"
 1752838383,24,Tristeza y empatía
 1752838853,43,"Enfermedad (resfrío, gripe porcina)"
 1752839420,21,Cómo va el día
@@ -57883,7 +57883,7 @@ id,cluster,nombre
 1754000068,1,Emociones y relaciones
 1754000435,0,"Misceláneo (votos, juegos, charla suelta)"
 1754000831,37,Aburrimiento y cansancio
-1754005672,37,Aburrimiento y cansancio
+1754005672,13,"Lugares cotidianos (casa, compras, hospital)"
 1754005799,1,Emociones y relaciones
 1754006211,19,Computadoras
 1754006241,17,Risas
@@ -60873,7 +60873,7 @@ id,cluster,nombre
 1760110658,1,Emociones y relaciones
 1760110723,20,Twitter (la plataforma)
 1760111082,5,"Personas por nombre (Jonas, Idol, Carradine)"
-1760111320,18,"Internet y redes (blog, Facebook)"
+1760111320,8,Mensajes y conexión online
 1760111474,21,Cómo va el día
 1760111928,26,Días de la semana
 1760112058,7,Dormir
@@ -63874,7 +63874,7 @@ id,cluster,nombre
 1771031936,10,"Lectura, escritura y tareas"
 1771032053,21,Cómo va el día
 1771032016,7,Dormir
-1771032136,0,"Misceláneo (votos, juegos, charla suelta)"
+1771032136,36,Salidas y viajes
 1771046124,4,Comida
 1771046384,3,Opiniones y acuerdo
 1771046442,6,"Ropa, pelo y apariencia"
@@ -66290,7 +66290,7 @@ id,cluster,nombre
 1792004174,0,"Misceláneo (votos, juegos, charla suelta)"
 1792004252,-1,sin palabras clave
 1792004250,19,Computadoras
-1792004299,30,"Bebidas (café, cerveza)"
+1792004299,13,"Lugares cotidianos (casa, compras, hospital)"
 1792004411,0,"Misceláneo (votos, juegos, charla suelta)"
 1792004402,18,"Internet y redes (blog, Facebook)"
 1792004373,26,Días de la semana
@@ -68966,7 +68966,7 @@ id,cluster,nombre
 1792694173,9,Agradecimientos y felicitaciones
 1792694140,8,Mensajes y conexión online
 1792694135,17,Risas
-1792694269,0,"Misceláneo (votos, juegos, charla suelta)"
+1792694269,34,Dolores
 1792694247,0,"Misceláneo (votos, juegos, charla suelta)"
 1792694218,44,Amor
 1792694339,42,Volver a casa
@@ -69327,7 +69327,7 @@ id,cluster,nombre
 1792867126,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1792867298,34,Dolores
 1792868314,39,Sol y verano
-1792868352,18,"Internet y redes (blog, Facebook)"
+1792868352,8,Mensajes y conexión online
 1792868469,38,"Celulares (iPhone, BlackBerry)"
 1792868438,2,Lugares y ciudades
 1792868435,3,Opiniones y acuerdo
@@ -70279,7 +70279,7 @@ id,cluster,nombre
 1793311255,4,Comida
 1793311501,41,"Eventos sociales (recitales, bodas)"
 1793311566,12,"Famosos (Jon & Kate, Miley, Farrah)"
-1793311665,0,"Misceláneo (votos, juegos, charla suelta)"
+1793311665,3,Opiniones y acuerdo
 1793311783,11,Películas y TV
 1793311984,36,Salidas y viajes
 1793311958,11,Películas y TV
@@ -71705,7 +71705,7 @@ id,cluster,nombre
 1794031590,23,Deporte y ejercicio
 1794031800,16,Respuestas cortas
 1794031975,10,"Lectura, escritura y tareas"
-1794032235,1,Emociones y relaciones
+1794032235,6,"Ropa, pelo y apariencia"
 1794032674,8,Mensajes y conexión online
 1794033127,1,Emociones y relaciones
 1794033146,13,"Lugares cotidianos (casa, compras, hospital)"
@@ -71777,7 +71777,7 @@ id,cluster,nombre
 1794069969,8,Mensajes y conexión online
 1794070186,14,"Planes (hoy, mañana, esta noche)"
 1794070375,2,Lugares y ciudades
-1794070427,12,"Famosos (Jon & Kate, Miley, Farrah)"
+1794070427,0,"Misceláneo (votos, juegos, charla suelta)"
 1794070501,44,Amor
 1794070422,3,Opiniones y acuerdo
 1794070576,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -74550,7 +74550,7 @@ id,cluster,nombre
 1822503593,41,"Eventos sociales (recitales, bodas)"
 1822503565,9,Agradecimientos y felicitaciones
 1822503602,30,"Bebidas (café, cerveza)"
-1822503617,1,Emociones y relaciones
+1822503617,6,"Ropa, pelo y apariencia"
 1822503660,1,Emociones y relaciones
 1822503657,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1822503734,1,Emociones y relaciones
@@ -74686,7 +74686,7 @@ id,cluster,nombre
 1822542177,33,Buenos días
 1822542260,2,Lugares y ciudades
 1822542136,19,Computadoras
-1822542285,36,Salidas y viajes
+1822542285,17,Risas
 1822542396,30,"Bebidas (café, cerveza)"
 1822542504,9,Agradecimientos y felicitaciones
 1822542409,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -81676,7 +81676,7 @@ id,cluster,nombre
 1827438088,11,Películas y TV
 1827438489,49,Día de la Madre y del Padre
 1827438618,5,"Personas por nombre (Jonas, Idol, Carradine)"
-1827438769,19,Computadoras
+1827438769,11,Películas y TV
 1827438878,2,Lugares y ciudades
 1827439076,26,Días de la semana
 1827439160,36,Salidas y viajes
@@ -81735,7 +81735,7 @@ id,cluster,nombre
 1827461860,24,Tristeza y empatía
 1827461885,3,Opiniones y acuerdo
 1827462286,11,Películas y TV
-1827462418,37,Aburrimiento y cansancio
+1827462418,3,Opiniones y acuerdo
 1827463129,20,Twitter (la plataforma)
 1827463247,2,Lugares y ciudades
 1827463619,8,Mensajes y conexión online
@@ -84190,7 +84190,7 @@ id,cluster,nombre
 1833726957,18,"Internet y redes (blog, Facebook)"
 1833727210,17,Risas
 1833727509,29,Tuitear
-1833727683,15,Música
+1833727683,19,Computadoras
 1833727900,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1833728842,1,Emociones y relaciones
 1833728939,22,Exámenes y escuela
@@ -84614,7 +84614,7 @@ id,cluster,nombre
 1833930500,1,Emociones y relaciones
 1833930540,16,Respuestas cortas
 1833930964,3,Opiniones y acuerdo
-1833931025,38,"Celulares (iPhone, BlackBerry)"
+1833931025,19,Computadoras
 1833932879,11,Películas y TV
 1833933780,8,Mensajes y conexión online
 1833936178,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -85159,7 +85159,7 @@ id,cluster,nombre
 1834188530,40,Cómo se siente
 1834190280,1,Emociones y relaciones
 1834190651,9,Agradecimientos y felicitaciones
-1834190842,8,Mensajes y conexión online
+1834190842,14,"Planes (hoy, mañana, esta noche)"
 1834190991,3,Opiniones y acuerdo
 1834191140,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1834191223,33,Buenos días
@@ -85197,7 +85197,7 @@ id,cluster,nombre
 1834202918,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1834203015,2,Lugares y ciudades
 1834203630,27,Buenas noches
-1834203698,0,"Misceláneo (votos, juegos, charla suelta)"
+1834203698,19,Computadoras
 1834204329,11,Películas y TV
 1834204291,14,"Planes (hoy, mañana, esta noche)"
 1834204393,19,Computadoras
@@ -87151,7 +87151,7 @@ id,cluster,nombre
 1835180410,30,"Bebidas (café, cerveza)"
 1835180362,30,"Bebidas (café, cerveza)"
 1835180696,3,Opiniones y acuerdo
-1835180832,14,"Planes (hoy, mañana, esta noche)"
+1835180832,36,Salidas y viajes
 1835181412,21,Cómo va el día
 1835181485,47,Cumpleaños
 1835181547,6,"Ropa, pelo y apariencia"
@@ -88728,7 +88728,7 @@ id,cluster,nombre
 1836282520,10,"Lectura, escritura y tareas"
 1836282489,19,Computadoras
 1836282703,22,Exámenes y escuela
-1836283283,0,"Misceláneo (votos, juegos, charla suelta)"
+1836283283,1,Emociones y relaciones
 1836283375,31,Transporte
 1836283570,2,Lugares y ciudades
 1836283714,21,Cómo va el día
@@ -92984,7 +92984,7 @@ id,cluster,nombre
 1881159047,2,Lugares y ciudades
 1881159509,2,Lugares y ciudades
 1881159653,8,Mensajes y conexión online
-1881160190,6,"Ropa, pelo y apariencia"
+1881160190,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1881160219,38,"Celulares (iPhone, BlackBerry)"
 1881160658,45,Fin de semana y vacaciones
 1881161649,21,Cómo va el día
@@ -94472,7 +94472,7 @@ id,cluster,nombre
 1882157339,33,Buenos días
 1882158850,7,Dormir
 1882159499,37,Aburrimiento y cansancio
-1882160009,18,"Internet y redes (blog, Facebook)"
+1882160009,38,"Celulares (iPhone, BlackBerry)"
 1882160565,25,Trabajo
 1882160943,41,"Eventos sociales (recitales, bodas)"
 1882161228,47,Cumpleaños
@@ -95605,7 +95605,7 @@ id,cluster,nombre
 1883241121,17,Risas
 1883241936,33,Buenos días
 1883242837,26,Días de la semana
-1883242782,37,Aburrimiento y cansancio
+1883242782,36,Salidas y viajes
 1883242906,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1883243131,48,Seguidores de Twitter
 1883243379,32,Mascotas
@@ -96768,7 +96768,7 @@ id,cluster,nombre
 1932355180,30,"Bebidas (café, cerveza)"
 1932355098,48,Seguidores de Twitter
 1932355474,2,Lugares y ciudades
-1932356316,10,"Lectura, escritura y tareas"
+1932356316,0,"Misceláneo (votos, juegos, charla suelta)"
 1932356821,44,Amor
 1932357904,35,Extrañar
 1932357979,1,Emociones y relaciones
@@ -96883,7 +96883,7 @@ id,cluster,nombre
 1932380253,19,Computadoras
 1932380341,0,"Misceláneo (votos, juegos, charla suelta)"
 1932380275,18,"Internet y redes (blog, Facebook)"
-1932380212,5,"Personas por nombre (Jonas, Idol, Carradine)"
+1932380212,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1932380268,22,Exámenes y escuela
 1932380399,1,Emociones y relaciones
 1932380478,5,"Personas por nombre (Jonas, Idol, Carradine)"
@@ -97442,7 +97442,7 @@ id,cluster,nombre
 1932498372,0,"Misceláneo (votos, juegos, charla suelta)"
 1932498289,22,Exámenes y escuela
 1932498275,39,Sol y verano
-1932498440,15,Música
+1932498440,23,Deporte y ejercicio
 1932498733,19,Computadoras
 1932499089,46,Despedidas
 1932499199,2,Lugares y ciudades
@@ -102031,7 +102031,7 @@ id,cluster,nombre
 1936100107,46,Despedidas
 1936100095,18,"Internet y redes (blog, Facebook)"
 1936100235,33,Buenos días
-1936100145,1,Emociones y relaciones
+1936100145,0,"Misceláneo (votos, juegos, charla suelta)"
 1936100172,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1936100122,48,Seguidores de Twitter
 1936100214,31,Transporte
@@ -107969,7 +107969,7 @@ id,cluster,nombre
 1961005845,22,Exámenes y escuela
 1961007118,26,Días de la semana
 1961033974,2,Lugares y ciudades
-1961034867,0,"Misceláneo (votos, juegos, charla suelta)"
+1961034867,10,"Lectura, escritura y tareas"
 1961044331,7,Dormir
 1961045980,2,Lugares y ciudades
 1961047211,21,Cómo va el día
@@ -109435,7 +109435,7 @@ id,cluster,nombre
 1964587010,17,Risas
 1964587729,3,Opiniones y acuerdo
 1964587830,41,"Eventos sociales (recitales, bodas)"
-1964588571,49,Día de la Madre y del Padre
+1964588571,1,Emociones y relaciones
 1964596143,29,Tuitear
 1964596180,24,Tristeza y empatía
 1964597197,43,"Enfermedad (resfrío, gripe porcina)"
@@ -111582,7 +111582,7 @@ id,cluster,nombre
 1968683024,24,Tristeza y empatía
 1968685421,2,Lugares y ciudades
 1968686580,35,Extrañar
-1968693162,18,"Internet y redes (blog, Facebook)"
+1968693162,19,Computadoras
 1968693272,10,"Lectura, escritura y tareas"
 1968695359,33,Buenos días
 1968695944,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -113061,7 +113061,7 @@ id,cluster,nombre
 1970746628,7,Dormir
 1970747003,6,"Ropa, pelo y apariencia"
 1970747766,43,"Enfermedad (resfrío, gripe porcina)"
-1970748217,0,"Misceláneo (votos, juegos, charla suelta)"
+1970748217,46,Despedidas
 1970748370,1,Emociones y relaciones
 1970748349,39,Sol y verano
 1970749119,7,Dormir
@@ -113786,7 +113786,7 @@ id,cluster,nombre
 1972097764,31,Transporte
 1972098190,4,Comida
 1972099261,30,"Bebidas (café, cerveza)"
-1972099527,11,Películas y TV
+1972099527,42,Volver a casa
 1972101459,39,Sol y verano
 1972113088,17,Risas
 1972114568,15,Música
@@ -114322,7 +114322,7 @@ id,cluster,nombre
 1973105022,4,Comida
 1973105320,18,"Internet y redes (blog, Facebook)"
 1973105924,9,Agradecimientos y felicitaciones
-1973106558,8,Mensajes y conexión online
+1973106558,19,Computadoras
 1973114251,3,Opiniones y acuerdo
 1973116410,12,"Famosos (Jon & Kate, Miley, Farrah)"
 1973121617,16,Respuestas cortas
@@ -116212,7 +116212,7 @@ id,cluster,nombre
 1977005164,16,Respuestas cortas
 1977006597,27,Buenas noches
 1977006661,0,"Misceláneo (votos, juegos, charla suelta)"
-1977007122,9,Agradecimientos y felicitaciones
+1977007122,36,Salidas y viajes
 1977007309,0,"Misceláneo (votos, juegos, charla suelta)"
 1977009141,10,"Lectura, escritura y tareas"
 1977014697,34,Dolores
@@ -116350,7 +116350,7 @@ id,cluster,nombre
 1977231015,44,Amor
 1977231311,0,"Misceláneo (votos, juegos, charla suelta)"
 1977233780,0,"Misceláneo (votos, juegos, charla suelta)"
-1977233758,12,"Famosos (Jon & Kate, Miley, Farrah)"
+1977233758,5,"Personas por nombre (Jonas, Idol, Carradine)"
 1977233741,4,Comida
 1977233923,1,Emociones y relaciones
 1977234097,1,Emociones y relaciones
@@ -120260,7 +120260,7 @@ id,cluster,nombre
 1983652662,22,Exámenes y escuela
 1983654007,14,"Planes (hoy, mañana, esta noche)"
 1983657182,10,"Lectura, escritura y tareas"
-1983657217,8,Mensajes y conexión online
+1983657217,19,Computadoras
 1983657263,3,Opiniones y acuerdo
 1983657666,32,Mascotas
 1983658295,8,Mensajes y conexión online
@@ -120442,7 +120442,7 @@ id,cluster,nombre
 1983977440,4,Comida
 1983978364,11,Películas y TV
 1983980577,22,Exámenes y escuela
-1983982010,18,"Internet y redes (blog, Facebook)"
+1983982010,19,Computadoras
 1983982584,40,Cómo se siente
 1983985407,36,Salidas y viajes
 1983985481,10,"Lectura, escritura y tareas"
@@ -120521,7 +120521,7 @@ id,cluster,nombre
 1984118638,8,Mensajes y conexión online
 1984119259,29,Tuitear
 1984120616,23,Deporte y ejercicio
-1984121192,9,Agradecimientos y felicitaciones
+1984121192,36,Salidas y viajes
 1984121090,3,Opiniones y acuerdo
 1984123118,30,"Bebidas (café, cerveza)"
 1984123405,26,Días de la semana
@@ -121889,12 +121889,12 @@ id,cluster,nombre
 1986880077,6,"Ropa, pelo y apariencia"
 1986880658,35,Extrañar
 1986880967,9,Agradecimientos y felicitaciones
-1986882887,15,Música
+1986882887,11,Películas y TV
 1986883444,0,"Misceláneo (votos, juegos, charla suelta)"
 1986896863,45,Fin de semana y vacaciones
 1986901323,11,Películas y TV
 1986901836,1,Emociones y relaciones
-1986903079,0,"Misceláneo (votos, juegos, charla suelta)"
+1986903079,38,"Celulares (iPhone, BlackBerry)"
 1986903803,41,"Eventos sociales (recitales, bodas)"
 1986904775,0,"Misceláneo (votos, juegos, charla suelta)"
 1986904894,11,Películas y TV
@@ -122208,7 +122208,7 @@ id,cluster,nombre
 1989137620,39,Sol y verano
 1989137976,13,"Lugares cotidianos (casa, compras, hospital)"
 1989139409,39,Sol y verano
-1989142098,17,Risas
+1989142098,36,Salidas y viajes
 1989142546,7,Dormir
 1989144631,31,Transporte
 1989144954,19,Computadoras
@@ -122466,7 +122466,7 @@ id,cluster,nombre
 1989519739,25,Trabajo
 1989521255,20,Twitter (la plataforma)
 1989522087,3,Opiniones y acuerdo
-1989522694,8,Mensajes y conexión online
+1989522694,19,Computadoras
 1989523810,25,Trabajo
 1989524791,16,Respuestas cortas
 1989532359,15,Música
@@ -124770,7 +124770,7 @@ id,cluster,nombre
 1994869654,29,Tuitear
 1994869922,6,"Ropa, pelo y apariencia"
 1994870251,8,Mensajes y conexión online
-1994892234,18,"Internet y redes (blog, Facebook)"
+1994892234,8,Mensajes y conexión online
 1994893327,18,"Internet y redes (blog, Facebook)"
 1994909052,37,Aburrimiento y cansancio
 1994910763,12,"Famosos (Jon & Kate, Miley, Farrah)"
@@ -126064,7 +126064,7 @@ id,cluster,nombre
 1998778219,19,Computadoras
 1998778584,18,"Internet y redes (blog, Facebook)"
 1998778848,43,"Enfermedad (resfrío, gripe porcina)"
-1998780708,19,Computadoras
+1998780708,11,Películas y TV
 1998793333,10,"Lectura, escritura y tareas"
 1998793371,22,Exámenes y escuela
 1998799977,13,"Lugares cotidianos (casa, compras, hospital)"
@@ -127704,7 +127704,7 @@ id,cluster,nombre
 2001673903,23,Deporte y ejercicio
 2001674545,9,Agradecimientos y felicitaciones
 2001675174,31,Transporte
-2001675637,31,Transporte
+2001675637,2,Lugares y ciudades
 2001681629,3,Opiniones y acuerdo
 2001682244,7,Dormir
 2001682265,36,Salidas y viajes
@@ -129205,7 +129205,7 @@ id,cluster,nombre
 2003220943,15,Música
 2003226778,1,Emociones y relaciones
 2003229750,4,Comida
-2003235595,6,"Ropa, pelo y apariencia"
+2003235595,13,"Lugares cotidianos (casa, compras, hospital)"
 2003235865,20,Twitter (la plataforma)
 2003241253,39,Sol y verano
 2003245140,44,Amor
@@ -130280,7 +130280,7 @@ id,cluster,nombre
 2007495575,2,Lugares y ciudades
 2007495678,44,Amor
 2007525328,0,"Misceláneo (votos, juegos, charla suelta)"
-2007526974,18,"Internet y redes (blog, Facebook)"
+2007526974,38,"Celulares (iPhone, BlackBerry)"
 2007529499,4,Comida
 2007529901,23,Deporte y ejercicio
 2007530256,39,Sol y verano
@@ -132646,7 +132646,7 @@ id,cluster,nombre
 2014271985,7,Dormir
 2014272476,2,Lugares y ciudades
 2014273267,9,Agradecimientos y felicitaciones
-2014273517,9,Agradecimientos y felicitaciones
+2014273517,36,Salidas y viajes
 2014273643,42,Volver a casa
 2014274070,15,Música
 2014274360,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -136946,7 +136946,7 @@ id,cluster,nombre
 2018618855,9,Agradecimientos y felicitaciones
 2018619478,30,"Bebidas (café, cerveza)"
 2018620293,10,"Lectura, escritura y tareas"
-2018620525,3,Opiniones y acuerdo
+2018620525,9,Agradecimientos y felicitaciones
 2018621045,1,Emociones y relaciones
 2018621225,8,Mensajes y conexión online
 2018626680,18,"Internet y redes (blog, Facebook)"
@@ -143290,7 +143290,7 @@ id,cluster,nombre
 2046523970,35,Extrañar
 2046524660,36,Salidas y viajes
 2046536334,28,Lluvia y clima
-2046542238,18,"Internet y redes (blog, Facebook)"
+2046542238,19,Computadoras
 2046543315,4,Comida
 2046543719,26,Días de la semana
 2046543609,4,Comida
@@ -143492,7 +143492,7 @@ id,cluster,nombre
 2046967644,43,"Enfermedad (resfrío, gripe porcina)"
 2046968129,46,Despedidas
 2046968826,36,Salidas y viajes
-2046972935,31,Transporte
+2046972935,23,Deporte y ejercicio
 2046979307,24,Tristeza y empatía
 2046979236,13,"Lugares cotidianos (casa, compras, hospital)"
 2046979992,4,Comida
@@ -145672,7 +145672,7 @@ id,cluster,nombre
 2050790638,14,"Planes (hoy, mañana, esta noche)"
 2050790810,21,Cómo va el día
 2050790692,4,Comida
-2050791781,16,Respuestas cortas
+2050791781,3,Opiniones y acuerdo
 2050792016,6,"Ropa, pelo y apariencia"
 2050792531,3,Opiniones y acuerdo
 2050792655,4,Comida
@@ -146794,7 +146794,7 @@ id,cluster,nombre
 2051907100,25,Trabajo
 2051907081,19,Computadoras
 2051908319,36,Salidas y viajes
-2051908479,0,"Misceláneo (votos, juegos, charla suelta)"
+2051908479,36,Salidas y viajes
 2051908980,37,Aburrimiento y cansancio
 2051909577,20,Twitter (la plataforma)
 2051910121,4,Comida
@@ -147400,7 +147400,7 @@ id,cluster,nombre
 2052625010,21,Cómo va el día
 2052630875,9,Agradecimientos y felicitaciones
 2052631374,33,Buenos días
-2052632020,9,Agradecimientos y felicitaciones
+2052632020,0,"Misceláneo (votos, juegos, charla suelta)"
 2052632602,6,"Ropa, pelo y apariencia"
 2052633158,17,Risas
 2052634092,29,Tuitear
@@ -147691,7 +147691,7 @@ id,cluster,nombre
 2053056533,12,"Famosos (Jon & Kate, Miley, Farrah)"
 2053058640,46,Despedidas
 2053062513,37,Aburrimiento y cansancio
-2053064291,18,"Internet y redes (blog, Facebook)"
+2053064291,11,Películas y TV
 2053065651,17,Risas
 2053065921,7,Dormir
 2053066257,2,Lugares y ciudades
@@ -152556,7 +152556,7 @@ id,cluster,nombre
 2063282009,3,Opiniones y acuerdo
 2063286590,20,Twitter (la plataforma)
 2063288456,25,Trabajo
-2063288603,37,Aburrimiento y cansancio
+2063288603,0,"Misceláneo (votos, juegos, charla suelta)"
 2063289759,48,Seguidores de Twitter
 2063289842,43,"Enfermedad (resfrío, gripe porcina)"
 2063296103,22,Exámenes y escuela
@@ -153788,7 +153788,7 @@ id,cluster,nombre
 2064893347,20,Twitter (la plataforma)
 2064895564,37,Aburrimiento y cansancio
 2064896486,10,"Lectura, escritura y tareas"
-2064896465,18,"Internet y redes (blog, Facebook)"
+2064896465,10,"Lectura, escritura y tareas"
 2064896943,29,Tuitear
 2064901919,2,Lugares y ciudades
 2064902049,-1,sin palabras clave
@@ -155979,7 +155979,7 @@ id,cluster,nombre
 2069587516,44,Amor
 2069587682,4,Comida
 2069587839,32,Mascotas
-2069588253,18,"Internet y redes (blog, Facebook)"
+2069588253,10,"Lectura, escritura y tareas"
 2069594585,2,Lugares y ciudades
 2069602766,0,"Misceláneo (votos, juegos, charla suelta)"
 2069602833,39,Sol y verano
@@ -157393,7 +157393,7 @@ id,cluster,nombre
 2169499461,7,Dormir
 2169499585,29,Tuitear
 2169499665,41,"Eventos sociales (recitales, bodas)"
-2169499660,11,Películas y TV
+2169499660,6,"Ropa, pelo y apariencia"
 2169499876,48,Seguidores de Twitter
 2169499729,8,Mensajes y conexión online
 2169499823,32,Mascotas
@@ -162062,7 +162062,7 @@ id,cluster,nombre
 2175052204,1,Emociones y relaciones
 2175052259,11,Películas y TV
 2175052350,6,"Ropa, pelo y apariencia"
-2175052479,41,"Eventos sociales (recitales, bodas)"
+2175052479,13,"Lugares cotidianos (casa, compras, hospital)"
 2175052518,4,Comida
 2175052525,5,"Personas por nombre (Jonas, Idol, Carradine)"
 2175052595,39,Sol y verano
@@ -167001,7 +167001,7 @@ id,cluster,nombre
 2189166137,12,"Famosos (Jon & Kate, Miley, Farrah)"
 2189166309,1,Emociones y relaciones
 2189166900,44,Amor
-2189168189,0,"Misceláneo (votos, juegos, charla suelta)"
+2189168189,8,Mensajes y conexión online
 2189168958,47,Cumpleaños
 2189169731,38,"Celulares (iPhone, BlackBerry)"
 2189169692,32,Mascotas
@@ -169178,7 +169178,7 @@ id,cluster,nombre
 2191921241,20,Twitter (la plataforma)
 2191921540,28,Lluvia y clima
 2191923323,39,Sol y verano
-2191924683,3,Opiniones y acuerdo
+2191924683,1,Emociones y relaciones
 2191925216,0,"Misceláneo (votos, juegos, charla suelta)"
 2191925953,21,Cómo va el día
 2191931637,6,"Ropa, pelo y apariencia"
@@ -169307,7 +169307,7 @@ id,cluster,nombre
 2192113793,10,"Lectura, escritura y tareas"
 2192116335,21,Cómo va el día
 2192117233,23,Deporte y ejercicio
-2192117211,37,Aburrimiento y cansancio
+2192117211,10,"Lectura, escritura y tareas"
 2192117455,43,"Enfermedad (resfrío, gripe porcina)"
 2192117913,10,"Lectura, escritura y tareas"
 2192118321,36,Salidas y viajes
@@ -171479,7 +171479,7 @@ id,cluster,nombre
 2201022805,22,Exámenes y escuela
 2201023799,0,"Misceláneo (votos, juegos, charla suelta)"
 2201027836,37,Aburrimiento y cansancio
-2201030195,0,"Misceláneo (votos, juegos, charla suelta)"
+2201030195,8,Mensajes y conexión online
 2201032818,6,"Ropa, pelo y apariencia"
 2201047109,18,"Internet y redes (blog, Facebook)"
 2201048102,28,Lluvia y clima
@@ -172183,7 +172183,7 @@ id,cluster,nombre
 2203674543,26,Días de la semana
 2203674960,11,Películas y TV
 2203678378,38,"Celulares (iPhone, BlackBerry)"
-2203679010,18,"Internet y redes (blog, Facebook)"
+2203679010,0,"Misceláneo (votos, juegos, charla suelta)"
 2203679903,14,"Planes (hoy, mañana, esta noche)"
 2203682716,47,Cumpleaños
 2203685311,3,Opiniones y acuerdo
@@ -173311,7 +173311,7 @@ id,cluster,nombre
 2205950310,15,Música
 2205950728,6,"Ropa, pelo y apariencia"
 2205951033,7,Dormir
-2205951460,10,"Lectura, escritura y tareas"
+2205951460,0,"Misceláneo (votos, juegos, charla suelta)"
 2205957061,6,"Ropa, pelo y apariencia"
 2205960255,19,Computadoras
 2205965310,15,Música
@@ -173434,7 +173434,7 @@ id,cluster,nombre
 2206243805,5,"Personas por nombre (Jonas, Idol, Carradine)"
 2206250894,6,"Ropa, pelo y apariencia"
 2206253266,2,Lugares y ciudades
-2206253769,37,Aburrimiento y cansancio
+2206253769,0,"Misceláneo (votos, juegos, charla suelta)"
 2206258003,18,"Internet y redes (blog, Facebook)"
 2206259290,34,Dolores
 2206260573,9,Agradecimientos y felicitaciones
@@ -174229,7 +174229,7 @@ id,cluster,nombre
 2208920270,11,Películas y TV
 2208933852,0,"Misceláneo (votos, juegos, charla suelta)"
 2208935524,14,"Planes (hoy, mañana, esta noche)"
-2208935648,6,"Ropa, pelo y apariencia"
+2208935648,14,"Planes (hoy, mañana, esta noche)"
 2208937123,22,Exámenes y escuela
 2208937956,22,Exámenes y escuela
 2208942650,28,Lluvia y clima
@@ -175248,7 +175248,7 @@ id,cluster,nombre
 2214047827,3,Opiniones y acuerdo
 2214050150,43,"Enfermedad (resfrío, gripe porcina)"
 2214053342,47,Cumpleaños
-2214054103,37,Aburrimiento y cansancio
+2214054103,0,"Misceláneo (votos, juegos, charla suelta)"
 2214057715,1,Emociones y relaciones
 2214071166,15,Música
 2214077153,4,Comida
@@ -177842,7 +177842,7 @@ id,cluster,nombre
 2221568186,36,Salidas y viajes
 2221569165,7,Dormir
 2221573052,34,Dolores
-2221575499,10,"Lectura, escritura y tareas"
+2221575499,0,"Misceláneo (votos, juegos, charla suelta)"
 2221575498,48,Seguidores de Twitter
 2221575844,0,"Misceláneo (votos, juegos, charla suelta)"
 2221578610,1,Emociones y relaciones
@@ -182416,7 +182416,7 @@ id,cluster,nombre
 2235498546,10,"Lectura, escritura y tareas"
 2235502204,34,Dolores
 2235504051,4,Comida
-2235504869,32,Mascotas
+2235504869,0,"Misceláneo (votos, juegos, charla suelta)"
 2235505287,24,Tristeza y empatía
 2235506597,25,Trabajo
 2235507998,37,Aburrimiento y cansancio
@@ -183476,7 +183476,7 @@ id,cluster,nombre
 2237936887,2,Lugares y ciudades
 2237938001,4,Comida
 2237942234,11,Películas y TV
-2237942408,37,Aburrimiento y cansancio
+2237942408,0,"Misceláneo (votos, juegos, charla suelta)"
 2237944784,14,"Planes (hoy, mañana, esta noche)"
 2237945728,22,Exámenes y escuela
 2237947118,30,"Bebidas (café, cerveza)"
@@ -184233,7 +184233,7 @@ id,cluster,nombre
 2241467575,42,Volver a casa
 2241470225,37,Aburrimiento y cansancio
 2241474692,18,"Internet y redes (blog, Facebook)"
-2241475289,1,Emociones y relaciones
+2241475289,0,"Misceláneo (votos, juegos, charla suelta)"
 2241476124,35,Extrañar
 2241477575,14,"Planes (hoy, mañana, esta noche)"
 2241479185,0,"Misceláneo (votos, juegos, charla suelta)"
@@ -186731,7 +186731,7 @@ id,cluster,nombre
 2249322226,31,Transporte
 2249322427,46,Despedidas
 2249322664,2,Lugares y ciudades
-2249323515,0,"Misceláneo (votos, juegos, charla suelta)"
+2249323515,3,Opiniones y acuerdo
 2249327370,42,Volver a casa
 2249331022,13,"Lugares cotidianos (casa, compras, hospital)"
 2249332428,20,Twitter (la plataforma)
@@ -190913,7 +190913,7 @@ id,cluster,nombre
 2260001432,38,"Celulares (iPhone, BlackBerry)"
 2260001692,16,Respuestas cortas
 2260002840,42,Volver a casa
-2260005029,19,Computadoras
+2260005029,0,"Misceláneo (votos, juegos, charla suelta)"
 2260007789,10,"Lectura, escritura y tareas"
 2260008363,7,Dormir
 2260008588,12,"Famosos (Jon & Kate, Miley, Farrah)"
@@ -192655,7 +192655,7 @@ id,cluster,nombre
 2263538756,34,Dolores
 2263539268,1,Emociones y relaciones
 2263539405,1,Emociones y relaciones
-2263539927,18,"Internet y redes (blog, Facebook)"
+2263539927,11,Películas y TV
 2263540820,6,"Ropa, pelo y apariencia"
 2263541702,5,"Personas por nombre (Jonas, Idol, Carradine)"
 2263542130,29,Tuitear
@@ -194834,7 +194834,7 @@ id,cluster,nombre
 2265249278,1,Emociones y relaciones
 2265249831,13,"Lugares cotidianos (casa, compras, hospital)"
 2265250430,8,Mensajes y conexión online
-2265250764,1,Emociones y relaciones
+2265250764,0,"Misceláneo (votos, juegos, charla suelta)"
 2265251970,41,"Eventos sociales (recitales, bodas)"
 2265252168,28,Lluvia y clima
 2265252255,4,Comida
@@ -198495,7 +198495,7 @@ id,cluster,nombre
 2284237137,0,"Misceláneo (votos, juegos, charla suelta)"
 2284237304,31,Transporte
 2284237227,8,Mensajes y conexión online
-2284238265,1,Emociones y relaciones
+2284238265,0,"Misceláneo (votos, juegos, charla suelta)"
 2284238582,24,Tristeza y empatía
 2284238833,15,Música
 2284238838,15,Música
@@ -199641,7 +199641,7 @@ id,cluster,nombre
 2285903791,19,Computadoras
 2285903904,1,Emociones y relaciones
 2285904138,9,Agradecimientos y felicitaciones
-2285904698,19,Computadoras
+2285904698,23,Deporte y ejercicio
 2285906222,29,Tuitear
 2285941277,32,Mascotas
 2285942806,21,Cómo va el día
@@ -205040,7 +205040,7 @@ id,cluster,nombre
 2300163934,4,Comida
 2300164062,31,Transporte
 2300164696,4,Comida
-2300166152,18,"Internet y redes (blog, Facebook)"
+2300166152,10,"Lectura, escritura y tareas"
 2300166349,43,"Enfermedad (resfrío, gripe porcina)"
 2300168199,6,"Ropa, pelo y apariencia"
 2300183955,18,"Internet y redes (blog, Facebook)"
@@ -205629,7 +205629,7 @@ id,cluster,nombre
 2301151669,7,Dormir
 2301152264,0,"Misceláneo (votos, juegos, charla suelta)"
 2301152489,38,"Celulares (iPhone, BlackBerry)"
-2301153401,0,"Misceláneo (votos, juegos, charla suelta)"
+2301153401,23,Deporte y ejercicio
 2301153592,21,Cómo va el día
 2301153693,0,"Misceláneo (votos, juegos, charla suelta)"
 2301154651,40,Cómo se siente
@@ -206021,7 +206021,7 @@ id,cluster,nombre
 2301939757,3,Opiniones y acuerdo
 2301940397,23,Deporte y ejercicio
 2301940315,19,Computadoras
-2301940625,11,Películas y TV
+2301940625,0,"Misceláneo (votos, juegos, charla suelta)"
 2301949441,19,Computadoras
 2301950099,0,"Misceláneo (votos, juegos, charla suelta)"
 2301950070,3,Opiniones y acuerdo
@@ -213910,7 +213910,7 @@ id,cluster,nombre
 2324877935,7,Dormir
 2324878029,5,"Personas por nombre (Jonas, Idol, Carradine)"
 2324880972,15,Música
-2324881310,18,"Internet y redes (blog, Facebook)"
+2324881310,19,Computadoras
 2324882645,8,Mensajes y conexión online
 2324883131,16,Respuestas cortas
 2324884750,22,Exámenes y escuela
@@ -214439,7 +214439,7 @@ id,cluster,nombre
 2325387686,18,"Internet y redes (blog, Facebook)"
 2325388090,37,Aburrimiento y cansancio
 2325389812,8,Mensajes y conexión online
-2325389940,18,"Internet y redes (blog, Facebook)"
+2325389940,19,Computadoras
 2325391664,38,"Celulares (iPhone, BlackBerry)"
 2325393320,2,Lugares y ciudades
 2325394555,22,Exámenes y escuela
